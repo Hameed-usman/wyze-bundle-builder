@@ -26,7 +26,11 @@
   min-width: 0;
 }
 
-/* Tablet (Figma 70:14135): builder full width, review below. */
+/*
+ * 768px–1439px (Figma 70:14135): builder full width, review stacked below.
+ * The side-by-side frame (68:9663) is drawn on a 1440 artboard with ~120px
+ * gutters; below that width it is cramped, so the stacked frame is used.
+ */
 @media (min-width: 768px) {
   .layout {
     padding: 40px 24px 64px;
@@ -44,8 +48,8 @@
   }
 }
 
-/* Desktop (Figma 68:9663, 1440px): 768px builder + 399px sticky review. */
-@media (min-width: 1200px) {
+/* ≥1440px (Figma 68:9663): 768px builder + 399px sticky review. */
+@media (min-width: 1440px) {
   .layout {
     display: grid;
     grid-template-columns: minmax(0, 768px) 399px;

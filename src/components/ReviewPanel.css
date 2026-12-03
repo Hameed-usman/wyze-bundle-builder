@@ -289,8 +289,8 @@
   text-align: center;
 }
 
-/* Tablet (Figma 70:14135): review spans the full width, line items left, totals right. */
-@media (min-width: 768px) and (max-width: 1199px) {
+/* 768px–1439px (Figma 70:14135): review spans the full width, line items left, totals right. */
+@media (min-width: 768px) and (max-width: 1439px) {
   .review__inner {
     padding: 20px 45px 31px;
   }
@@ -308,5 +308,50 @@
 
   .review__checkout {
     flex: 0 0 358px;
+  }
+}
+
+/* 1200px–1439px (Figma 70:14135): 552px line-item column, 52px gutter, larger type. */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .review__inner {
+    padding: 20px 20px 31px;
+  }
+
+  .review__title {
+    font-size: 28px;
+    line-height: 28px;
+  }
+
+  .review__lede {
+    font-size: 16px;
+    line-height: 20.8px;
+  }
+
+  .review__summary {
+    gap: 52px;
+  }
+
+  .review__lines {
+    flex: 0 1 552px;
+  }
+
+  .review__checkout {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .review-line__name {
+    font-size: 18px;
+    line-height: 20px;
+  }
+
+  .review-line__price {
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .review-line__plan-name {
+    font-size: 20px;
+    line-height: 20px;
   }
 }
