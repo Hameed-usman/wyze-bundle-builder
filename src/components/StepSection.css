@@ -1,0 +1,155 @@
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  scroll-margin-top: 16px;
+}
+
+.step[data-open='true'] {
+  padding-top: 15px;
+  border-radius: var(--radius-panel);
+  background: var(--color-panel);
+}
+
+.step__eyebrow {
+  padding: 0 15px;
+  color: var(--color-step-label);
+  font-size: 10px;
+  line-height: 10px;
+  font-weight: 500;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.step[data-open='true'] .step__eyebrow {
+  font-size: 12px;
+  line-height: 12px;
+}
+
+.step__frame {
+  border-top: 1px solid var(--color-rule);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.step[data-open='true'] .step__frame {
+  border-bottom: 0;
+}
+
+.step__heading {
+  font: inherit;
+}
+
+.step__trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 20px 15px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.step[data-open='true'] .step__trigger {
+  padding-bottom: 15px;
+}
+
+.step__icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+}
+
+.step__title {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: var(--color-ink-strong);
+  font-size: 22px;
+  line-height: 22px;
+  font-weight: 600;
+}
+
+.step__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.step__count {
+  color: var(--color-brand);
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Desktop shows the count only on the open step (Figma 68:9663). */
+.step__count[data-show='false'] {
+  display: none;
+}
+
+.step__caret {
+  width: 12px;
+  height: 12px;
+}
+
+.step__panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 0 15px 20px;
+}
+
+.step__panel[hidden] {
+  display: none;
+}
+
+.step__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.step__grid > .card {
+  flex: 0 1 calc(50% - 7.5px);
+}
+
+.step__next {
+  height: 39px;
+  padding: 5px 24px;
+  border: 1px solid var(--color-brand);
+  border-radius: var(--radius-button);
+  background: transparent;
+  color: var(--color-brand);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.step__next:hover {
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+}
+
+/* Mobile (Figma 74:19845): one card per row, count shown on every step. */
+@media (max-width: 767px) {
+  .step__title {
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .step__count[data-show='false'] {
+    display: inline;
+  }
+
+  .step__grid > .card {
+    flex-basis: 100%;
+  }
+}

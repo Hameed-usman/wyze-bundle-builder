@@ -1,0 +1,85 @@
+.stepper {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.stepper--card {
+  width: 80px;
+  height: 35px;
+  justify-content: center;
+  gap: 10px;
+}
+
+.stepper--review {
+  width: 72px;
+  height: 28px;
+  justify-content: space-between;
+}
+
+.stepper__button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-stepper);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+/* Expands the hit area to 32px without changing the 20px visual size. */
+.stepper__button::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+}
+
+.stepper--card .stepper__button {
+  background: var(--color-stepper-fill);
+}
+
+.stepper--card .stepper__button:disabled {
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 2px var(--color-stepper-border);
+  cursor: not-allowed;
+}
+
+.stepper--card .stepper__button:disabled img {
+  opacity: 0.3;
+}
+
+.stepper--review .stepper__button {
+  background: var(--color-surface);
+}
+
+.stepper--review .stepper__button:disabled {
+  background: var(--color-stepper-disabled);
+  box-shadow: inset 0 0 0 1px var(--color-divider);
+  cursor: not-allowed;
+}
+
+.stepper__button:not(:disabled):hover {
+  background: var(--color-stepper-border);
+}
+
+.stepper__value {
+  min-width: 10px;
+  color: var(--color-ink-strong);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.stepper--card .stepper__value {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.stepper--review .stepper__value {
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 600;
+}

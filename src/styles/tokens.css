@@ -1,0 +1,40 @@
+/* Design tokens taken from the Figma "Bundle Builder" frames. */
+:root {
+  --font-sans: 'Gilroy', var(--font-urbanist), 'Urbanist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-brand: #4e2fd2;
+  --color-brand-hover: #3f22b8;
+  --color-on-brand: #ffffff;
+
+  --color-page: #ffffff;
+  --color-panel: #edf4ff;
+  --color-surface: #ffffff;
+
+  --color-ink: #1f1f1f;
+  --color-ink-strong: #0b0d10;
+  --color-ink-soft: rgb(31 31 31 / 0.75);
+  --color-step-label: #484848;
+  --color-muted: #6f7882;
+  --color-category: #a8b2bd;
+  --color-price: #575757;
+  --color-sale: #d8392b;
+  --color-success: #0aa288;
+  --color-link: #0046c7;
+
+  --color-rule: #1f1f1f;
+  --color-divider: #ced6de;
+  --color-swatch-border: #cccccc;
+  --color-swatch-active-border: #0aa288;
+  --color-swatch-active-bg: rgb(29 240 187 / 0.04);
+
+  --color-stepper-fill: #f0f4f7;
+  --color-stepper-border: #e6ebf0;
+  --color-stepper-disabled: #f1f1f2;
+
+  --radius-panel: 10px;
+  --radius-card: 10px;
+  --radius-button: 7px;
+  --radius-stepper: 4px;
+
+  --focus-ring: 0 0 0 2px var(--color-page), 0 0 0 4px var(--color-brand);
+}

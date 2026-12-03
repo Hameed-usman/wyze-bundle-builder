@@ -1,0 +1,63 @@
+/* Mobile first (Figma 74:19845, 390px). */
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  width: 100%;
+  max-width: 1213px;
+  margin: 0 auto;
+  padding: 24px 0 40px;
+}
+
+.layout__title {
+  padding: 0 15px 8px;
+  color: var(--color-ink-strong);
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 700;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.layout__builder {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  min-width: 0;
+}
+
+/* Tablet (Figma 70:14135): builder full width, review below. */
+@media (min-width: 768px) {
+  .layout {
+    padding: 40px 24px 64px;
+    gap: 24px;
+  }
+
+  .layout__title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+}
+
+/* Desktop (Figma 68:9663, 1440px): 768px builder + 399px sticky review. */
+@media (min-width: 1200px) {
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 768px) 399px;
+    justify-content: center;
+    align-items: start;
+    column-gap: 24px;
+    max-width: none;
+    padding: 64px 24px;
+  }
+
+  .layout__review {
+    position: sticky;
+    top: 24px;
+  }
+}
