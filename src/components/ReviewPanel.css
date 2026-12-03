@@ -294,11 +294,11 @@
 }
 
 /*
- * Stacked tiers — tablet 768–1199px and wide ≥1440px (Figma 70:14135):
+ * Stacked tiers — tablet 768–959px and wide ≥1440px (Figma 70:14135):
  * review spans the full width, line items left, totals right.
- * The 1200–1439px desktop tier keeps the narrow sidebar defaults.
+ * The 960–1439px desktop tier keeps the narrow sidebar defaults.
  */
-@media (min-width: 768px) and (max-width: 1199px), (min-width: 1440px) {
+@media (min-width: 768px) and (max-width: 959px), (min-width: 1440px) {
   .review__inner {
     padding: 20px 45px 31px;
   }

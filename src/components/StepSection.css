@@ -117,6 +117,7 @@
 
 .step__grid > .card {
   flex: 0 1 calc(50% - 7.5px);
+  min-width: 0;
 }
 
 .step__next {

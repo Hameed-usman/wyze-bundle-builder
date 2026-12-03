@@ -29,8 +29,8 @@
 /*
  * Breakpoint tiers:
  *   <768px        mobile   (74:19845) single column
- *   768–1199px    tablet   builder full width, review stacked below
- *   1200–1439px   desktop  (68:9663)  builder + sticky review side by side
+ *   768–959px     tablet   builder full width, review stacked below
+ *   960–1439px    desktop  (68:9663)  builder + sticky review side by side
  *   ≥1440px       wide     (70:14135) builder full width, review stacked below
  */
 @media (min-width: 768px) {
@@ -50,11 +50,14 @@
   }
 }
 
-/* Desktop 1200–1439px (Figma 68:9663): fluid builder up to 768px + 399px sticky review. */
-@media (min-width: 1200px) and (max-width: 1439px) {
+/*
+ * Desktop 960–1439px (Figma 68:9663): fluid builder up to 768px + sticky review.
+ * The review column flexes 300→399px so laptop widths keep the side-by-side layout.
+ */
+@media (min-width: 960px) and (max-width: 1439px) {
   .layout {
     display: grid;
-    grid-template-columns: minmax(0, 768px) 399px;
+    grid-template-columns: minmax(0, 768px) clamp(300px, 30vw, 399px);
     justify-content: center;
     align-items: start;
     column-gap: 24px;
