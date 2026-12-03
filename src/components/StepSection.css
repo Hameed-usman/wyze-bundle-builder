@@ -138,8 +138,8 @@
   color: var(--color-on-brand);
 }
 
-/* 1200px–1439px (Figma 70:14135): 28px headings, five vertical cards per row. */
-@media (min-width: 1200px) and (max-width: 1439px) {
+/* Wide ≥1440px (Figma 70:14135): 28px headings, five vertical cards per row. */
+@media (min-width: 1440px) {
   .step__icon {
     width: 30px;
     height: 30px;

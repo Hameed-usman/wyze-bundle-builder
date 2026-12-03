@@ -83,7 +83,7 @@ export function ReviewPanel() {
   const lines = useMemo(() => reviewLines(state, catalog), [state, catalog])
   const groups = useMemo(() => groupLinesByCategory(lines), [lines])
   const sums = useMemo(() => totals(lines), [lines])
-  const { shipping, financing, guaranteeBadge } = catalog.review
+  const { shipping, financing, guaranteeBadge, guarantee } = catalog.review
   const isEmpty = lines.length === 0
 
   function handleCheckout() {
@@ -151,6 +151,10 @@ export function ReviewPanel() {
                 width={78}
                 height={78}
               />
+              <div className="review__guarantee">
+                <p className="review__guarantee-title">{guarantee.title}</p>
+                <p className="review__guarantee-body">{guarantee.body}</p>
+              </div>
               <div className="review__total-block">
                 <p className="review__financing">{financing}</p>
                 <p className="review__total" aria-live="polite" aria-atomic="true">

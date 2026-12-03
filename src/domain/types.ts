@@ -40,6 +40,7 @@ export interface ReviewStaticContent {
   shipping: { label: string; compareAt: string; value: string }
   financing: string
   guaranteeBadge: { image: string; alt: string }
+  guarantee: { title: string; body: string }
 }
 
 export interface Catalog {

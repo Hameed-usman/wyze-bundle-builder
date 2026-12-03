@@ -289,8 +289,16 @@
   text-align: center;
 }
 
-/* 768px–1439px (Figma 70:14135): review spans the full width, line items left, totals right. */
-@media (min-width: 768px) and (max-width: 1439px) {
+.review__guarantee {
+  display: none;
+}
+
+/*
+ * Stacked tiers — tablet 768–1199px and wide ≥1440px (Figma 70:14135):
+ * review spans the full width, line items left, totals right.
+ * The 1200–1439px desktop tier keeps the narrow sidebar defaults.
+ */
+@media (min-width: 768px) and (max-width: 1199px), (min-width: 1440px) {
   .review__inner {
     padding: 20px 45px 31px;
   }
@@ -311,10 +319,45 @@
   }
 }
 
-/* 1200px–1439px (Figma 70:14135): 552px line-item column, 52px gutter, larger type. */
-@media (min-width: 1200px) and (max-width: 1439px) {
+/* Wide ≥1440px (Figma 70:14135): 552px line-item column, 52px gutter, larger type, guarantee copy. */
+@media (min-width: 1440px) {
   .review__inner {
     padding: 20px 20px 31px;
+  }
+
+  .review__totals {
+    display: grid;
+    grid-template-columns: 78px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 16px;
+    row-gap: 16px;
+  }
+
+  .review__guarantee {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .review__guarantee-title {
+    color: var(--color-ink-strong);
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 600;
+  }
+
+  .review__guarantee-body {
+    color: var(--color-ink);
+    font-size: 14px;
+    line-height: 20px;
+    text-wrap: pretty;
+  }
+
+  .review__total-block {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .review__title {

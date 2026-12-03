@@ -170,6 +170,10 @@
     "guaranteeBadge": {
       "image": "/figma/satisfaction-badge.png",
       "alt": "100% Wyze satisfaction guarantee. Try worry-free for 30 days."
+    },
+    "guarantee": {
+      "title": "30-day hassle-free returns",
+      "body": "If you’re not totally in love with the product, we will refund you 100%."
     }
   }
 }

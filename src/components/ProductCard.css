@@ -108,8 +108,8 @@
   color: var(--color-price);
 }
 
-/* 1200px–1439px (Figma 70:14135): image on top, copy below, inline prices. */
-@media (min-width: 1200px) and (max-width: 1439px) {
+/* Wide ≥1440px (Figma 70:14135): image on top, copy below, inline prices. */
+@media (min-width: 1440px) {
   .card {
     flex-direction: column;
     align-items: stretch;
